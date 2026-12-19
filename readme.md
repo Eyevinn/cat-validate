@@ -14,7 +14,7 @@
 [![made with hearth by Eyevinn](https://img.shields.io/badge/made%20with%20%E2%99%A5%20by-Eyevinn-59cbe8.svg?style=flat-square)](https://github.com/eyevinn)
 [![Slack](http://slack.streamingtech.se/badge.svg)](http://slack.streamingtech.se)
 <br />
-[![Badge OSC](https://img.shields.io/badge/Evaluate-24243B?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTIiIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yODIxXzMxNjcyKSIvPgo8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI3IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiLz4KPGRlZnM%2BCjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8yODIxXzMxNjcyIiB4MT0iMTIiIHkxPSIwIiB4Mj0iMTIiIHkyPSIyNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjQzE4M0ZGIi8%2BCjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzREQzlGRiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM%2BCjwvc3ZnPgo%3D)](https://app.osaas.io/browse/eyevinn-cat-validate)
+[![Badge OSC](https://img.shields.io/badge/Evaluate-24243B?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTIiIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yODIxXzMxNjcyKSIvPgo8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI3IiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjIiLz4KPGRlZnM%2BCjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8yODIxXzMxNjcyIiB4MT0iMTIiIHkxPSIwIiB4Mj0iMTIiIHkyPSIyNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjQzE4M0ZGIi8%2BCjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzREQzlGRiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM%2BCjwvc3ZnPgo%3D)](https://www.liivo.ai/service/eyevinn-cat-validate.html)
 
 </div>
 
@@ -22,9 +22,9 @@ A service for validation of Common Access Tokens (CTA-5007). Based on the `@eyev
 
 ## Eyevinn Open Source Cloud
 
-Available as an open web service in [Eyevinn Open Source Cloud (OSC)](https://www.osaas.io).
+Available as an open web service in [Eyevinn Open Source Cloud (OSC)](https://www.liivo.ai/).
 
-1. Sign up for an [OSC account](https://www.osaas.io)
+1. Sign up for an [OSC account](https://www.liivo.ai/)
 2. Get the personal access token in the web console (Settings/API)
 3. Store it in the environment variable `OSC_ACCESS_TOKEN` in your shell
 
@@ -86,7 +86,7 @@ In response we will get status `401` if the validation endpoint denies access to
 
 ### Token store
 
-For storing and counting token usage you provide a URL to a [Redis key/value store](https://app.osaas.io/dashboard/service/valkey-io-valkey).
+For storing and counting token usage you provide a URL to a [Redis key/value store](https://www.liivo.ai/service/valkey-io-valkey.html).
 
 ```bash
 % docker run --rm -p 8000:8000 \
@@ -97,7 +97,7 @@ For storing and counting token usage you provide a URL to a [Redis key/value sto
 
 ### Token logs
 
-To log all used tokens for usage analysis you provide a URL to a [ClickHouse database server](https://app.osaas.io/dashboard/service/clickhouse-clickhouse).
+To log all used tokens for usage analysis you provide a URL to a [ClickHouse database server](https://www.liivo.ai/service/clickhouse-clickhouse.html).
 
 ```bash
 % docker run --rm -p 8000:8000 \
